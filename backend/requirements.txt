@@ -2,6 +2,8 @@ fastapi
 uvicorn[standard]
 sqlalchemy[asyncio]
 asyncpg
+alembic
+greenlet
 pydantic
 pydantic-settings
 python-dotenv
